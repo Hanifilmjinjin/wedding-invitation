@@ -41,7 +41,7 @@ export default function IntroAnimation() {
         {Array.from({ length: RIBBON_COUNT }).map((_, i) => (
           <div
             key={i}
-            className="h-full flex-1 origin-top bg-[#a8d96c]"
+            className="h-full flex-1 origin-top bg-[#d9c7a0]"
             style={{
               transform: phase === "petals" ? "scaleY(0)" : "scaleY(1)",
               transition: `transform 0.7s cubic-bezier(0.65,0,0.35,1) ${i * 0.08}s`,
@@ -71,7 +71,7 @@ export default function IntroAnimation() {
               left: `${p.left}%`,
               width: p.size,
               height: p.size * 0.8,
-              backgroundColor: "#c9e8a0",
+              backgroundColor: "#ead9b2",
               animation: `petalFall ${p.duration}s ease-in ${p.delay}s forwards`,
               transform: `rotate(${p.rotate}deg)`,
             }}

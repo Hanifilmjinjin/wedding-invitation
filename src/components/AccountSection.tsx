@@ -25,7 +25,7 @@ export default function AccountSection() {
         onClick={() => setOpenSide(openSide === side ? null : side)}
         className="flex w-full items-center justify-between px-5 py-4"
       >
-        <span className="text-sm font-medium text-[#20301a]">{label}</span>
+        <span className="text-sm font-medium text-[#3c2f1c]">{label}</span>
         <svg
           width="16"
           height="16"
@@ -51,7 +51,7 @@ export default function AccountSection() {
               <button
                 type="button"
                 onClick={() => copy(acc.bank, acc.number)}
-                className="rounded-md bg-[#20301a] px-3 py-1.5 text-xs text-white"
+                className="rounded-md bg-[#3c2f1c] px-3 py-1.5 text-xs text-white"
               >
                 복사
               </button>
@@ -63,15 +63,15 @@ export default function AccountSection() {
   );
 
   return (
-    <section className="bg-[#a8d96c] px-6 py-16">
+    <section className="bg-[#d9c7a0] px-6 py-16">
       <FadeIn>
-        <p className="text-center font-mono text-xs tracking-[0.25em] text-[#20301a]/70">
+        <p className="text-center font-mono text-xs tracking-[0.25em] text-[#3c2f1c]/70">
           ACCOUNT
         </p>
-        <h2 className="mt-2 text-center font-serif text-2xl italic text-[#20301a]">
+        <h2 className="mt-2 text-center font-serif text-2xl italic text-[#3c2f1c]">
           마음 전하실 곳
         </h2>
-        <p className="mt-2 text-center text-xs leading-relaxed text-[#20301a]/70">
+        <p className="mt-2 text-center text-xs leading-relaxed text-[#3c2f1c]/70">
           참석이 어려우신 분들을 위해 안내드립니다.
         </p>
       </FadeIn>

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Space_Mono } from "next/font/google";
+import { Cormorant_Garamond, Space_Mono, Parisienne } from "next/font/google";
 import "./globals.css";
 import GrainOverlay from "@/components/GrainOverlay";
 import BgmToggle from "@/components/BgmToggle";
@@ -18,6 +18,14 @@ const spaceMono = Space_Mono({
   subsets: ["latin"],
   weight: ["400", "700"],
   variable: "--font-space-mono",
+  display: "swap",
+});
+
+// 청첩장 상단 영문 이름에 쓰이는 우아한 필기체
+const parisienne = Parisienne({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-script",
   display: "swap",
 });
 
@@ -50,7 +58,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ko" className={`${cormorant.variable} ${spaceMono.variable}`}>
+    <html lang="ko" className={`${cormorant.variable} ${spaceMono.variable} ${parisienne.variable}`}>
       <head>
         {/* Pretendard (한글 웹폰트) - CDN */}
         <link

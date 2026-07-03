@@ -19,8 +19,8 @@ export default function TitleCard() {
         <p className="font-serif text-sm italic tracking-[0.3em] text-white/85">
           We Are Getting Married
         </p>
-        <h1 className="font-serif text-3xl tracking-wide">
-          {groom.name} <span className="mx-1 text-xl align-middle">&amp;</span> {bride.name}
+        <h1 className="font-script text-6xl leading-tight tracking-wide drop-shadow-sm">
+          {groom.engName} <span className="mx-1 align-middle text-4xl">&amp;</span> {bride.engName}
         </h1>
         <p className="font-mono text-xs tracking-widest text-white/80">
           {weddingDate.year}. {String(weddingDate.month).padStart(2, "0")}.{" "}

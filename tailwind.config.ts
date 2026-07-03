@@ -9,13 +9,14 @@ const config: Config = {
     extend: {
       colors: {
         base: "#f2f8ed",
-        accent: "#a8d96c",
+        accent: "#d9c7a0",
         cream: "#fffdf8",
       },
       fontFamily: {
         sans: ["Pretendard", "-apple-system", "sans-serif"],
         serif: ["var(--font-cormorant)", "serif"],
         mono: ["var(--font-space-mono)", "monospace"],
+        script: ["var(--font-script)", "cursive"],
       },
       maxWidth: {
         mobile: "480px",

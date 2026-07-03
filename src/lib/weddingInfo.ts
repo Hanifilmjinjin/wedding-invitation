@@ -5,6 +5,7 @@
 
 export const groom = {
   name: "유진",
+  engName: "Yujin",
   fullLabel: "신랑 유진",
   // 부모님 성함을 넣고 싶다면 아래 주석을 해제하고 채워주세요.
   // parents: "OOO · OOO의 아들",
@@ -12,6 +13,7 @@ export const groom = {
 
 export const bride = {
   name: "남하은",
+  engName: "Namhaeun",
   fullLabel: "신부 남하은",
   // parents: "OOO · OOO의 딸",
 };
@@ -82,9 +84,25 @@ export const firebaseConfig = {
 
 export const guestbookCollectionName = "guestbook";
 
+// 참석여부(RSVP) Firestore 컬렉션명
+export const rsvpCollectionName = "rsvp";
+
+// 식전 영상 설정
+// type을 "youtube"로 두면 youtubeUrl의 영상이 연결됩니다.
+// 나중에 직접 촬영한 영상으로 바꾸고 싶다면 type을 "local"로 바꾸고
+// public/wedding-video.mp4 파일을 넣어주세요.
+export const videoInfo = {
+  type: "youtube" as "youtube" | "local",
+  youtubeUrl: "https://www.youtube.com/watch?v=lwuilvtfS4A",
+  localSrc: "/wedding-video.mp4",
+  poster: "/video-poster.jpg", // local 영상 재생 전 표시될 썸네일 (youtube는 자체 썸네일 사용)
+  title: "우리의 이야기",
+  caption: "함께해온 시간을 짧은 영상에 담았습니다",
+};
+
 // 갤러리 사진 개수 (현재 5장 적용됨 — 사진을 더 추가하면 이 숫자를 늘려주세요.
 // public/gallery/6.jpg, 7.jpg ... 형식으로 이어서 추가하면 최대 30장까지 지원됩니다.)
-export const galleryPhotoCount = 5;
+export const galleryPhotoCount = 6;
 
 // SNS(카카오톡) 공유 정보
 export const shareInfo = {

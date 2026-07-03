@@ -54,12 +54,12 @@ export default function BgmToggle() {
     >
       {playing ? (
         <span className="flex items-end gap-[2px] h-4">
-          <span className="w-[3px] bg-[#5c7a3a] animate-[shimmer_1s_ease-in-out_infinite]" style={{ height: "60%" }} />
-          <span className="w-[3px] bg-[#5c7a3a] h-full" />
-          <span className="w-[3px] bg-[#5c7a3a]" style={{ height: "40%" }} />
+          <span className="w-[3px] bg-[#9c7c46] animate-[shimmer_1s_ease-in-out_infinite]" style={{ height: "60%" }} />
+          <span className="w-[3px] bg-[#9c7c46] h-full" />
+          <span className="w-[3px] bg-[#9c7c46]" style={{ height: "40%" }} />
         </span>
       ) : (
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5c7a3a" strokeWidth="2">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9c7c46" strokeWidth="2">
           <path d="M11 5 6 9H2v6h4l5 4V5Z" />
           <line x1="23" y1="9" x2="17" y2="15" />
           <line x1="17" y1="9" x2="23" y2="15" />

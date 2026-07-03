@@ -115,7 +115,7 @@ export default function GuestBookSection() {
   return (
     <section className="bg-[#f2f8ed] px-6 py-16">
       <FadeIn>
-        <p className="text-center font-mono text-xs tracking-[0.25em] text-[#5c7a3a]">
+        <p className="text-center font-mono text-xs tracking-[0.25em] text-[#9c7c46]">
           GUEST BOOK
         </p>
         <h2 className="mt-2 text-center font-serif text-2xl italic text-[#2c2c24]">
@@ -131,7 +131,7 @@ export default function GuestBookSection() {
               onChange={(e) => setName(e.target.value)}
               placeholder="이름"
               maxLength={20}
-              className="w-1/2 rounded-lg border border-[#e0e6d8] bg-[#f8fbf4] px-3 py-2 text-sm outline-none focus:border-[#a8d96c]"
+              className="w-1/2 rounded-lg border border-[#e0e6d8] bg-[#f8fbf4] px-3 py-2 text-sm outline-none focus:border-[#d9c7a0]"
             />
             <input
               value={password}
@@ -139,7 +139,7 @@ export default function GuestBookSection() {
               placeholder="비밀번호"
               type="password"
               maxLength={20}
-              className="w-1/2 rounded-lg border border-[#e0e6d8] bg-[#f8fbf4] px-3 py-2 text-sm outline-none focus:border-[#a8d96c]"
+              className="w-1/2 rounded-lg border border-[#e0e6d8] bg-[#f8fbf4] px-3 py-2 text-sm outline-none focus:border-[#d9c7a0]"
             />
           </div>
           <textarea
@@ -148,12 +148,12 @@ export default function GuestBookSection() {
             placeholder="따뜻한 축하 메시지를 남겨주세요"
             rows={3}
             maxLength={300}
-            className="mt-2 w-full resize-none rounded-lg border border-[#e0e6d8] bg-[#f8fbf4] px-3 py-2 text-sm outline-none focus:border-[#a8d96c]"
+            className="mt-2 w-full resize-none rounded-lg border border-[#e0e6d8] bg-[#f8fbf4] px-3 py-2 text-sm outline-none focus:border-[#d9c7a0]"
           />
           <button
             type="submit"
             disabled={submitting}
-            className="mt-3 w-full rounded-lg bg-[#a8d96c] py-2.5 text-sm font-medium text-[#20301a] transition-opacity disabled:opacity-60"
+            className="mt-3 w-full rounded-lg bg-[#d9c7a0] py-2.5 text-sm font-medium text-[#3c2f1c] transition-opacity disabled:opacity-60"
           >
             {submitting ? "등록 중..." : "메시지 남기기"}
           </button>
@@ -190,7 +190,7 @@ export default function GuestBookSection() {
                   value={deletePassword}
                   onChange={(e) => setDeletePassword(e.target.value)}
                   placeholder="비밀번호 확인"
-                  className="flex-1 rounded-lg border border-[#e0e6d8] px-3 py-1.5 text-xs outline-none focus:border-[#a8d96c]"
+                  className="flex-1 rounded-lg border border-[#e0e6d8] px-3 py-1.5 text-xs outline-none focus:border-[#d9c7a0]"
                 />
                 <button
                   type="button"

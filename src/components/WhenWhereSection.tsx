@@ -8,9 +8,9 @@ export default function WhenWhereSection() {
   const { label } = useCountdown();
 
   return (
-    <section className="bg-[#a8d96c] px-6 py-20 text-[#20301a]">
+    <section className="bg-[#d9c7a0] px-6 py-20 text-[#3c2f1c]">
       <FadeIn>
-        <p className="text-center font-mono text-xs tracking-[0.25em] text-[#20301a]/70">
+        <p className="text-center font-mono text-xs tracking-[0.25em] text-[#3c2f1c]/70">
           WHEN &amp; WHERE
         </p>
       </FadeIn>
@@ -36,7 +36,7 @@ export default function WhenWhereSection() {
         <div className="mx-auto mt-10 max-w-[280px] text-center">
           <p className="font-serif text-xl">{venue.name}</p>
           <p className="mt-1 text-sm">{venue.hallDetail}</p>
-          <p className="mt-3 text-sm leading-relaxed text-[#20301a]/80">{venue.roadAddress}</p>
+          <p className="mt-3 text-sm leading-relaxed text-[#3c2f1c]/80">{venue.roadAddress}</p>
         </div>
       </FadeIn>
     </section>

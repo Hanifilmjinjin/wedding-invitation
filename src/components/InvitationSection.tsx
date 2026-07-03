@@ -31,7 +31,7 @@ export default function InvitationSection() {
       </FadeIn>
 
       <FadeIn delay={300}>
-        <p className="mt-10 text-center font-mono text-sm tracking-wide text-[#5c7a3a]">
+        <p className="mt-10 text-center font-mono text-sm tracking-wide text-[#9c7c46]">
           {groom.name} · {bride.name}
         </p>
       </FadeIn>

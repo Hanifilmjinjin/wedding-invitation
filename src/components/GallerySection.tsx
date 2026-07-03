@@ -37,7 +37,7 @@ export default function GallerySection() {
   return (
     <section className="bg-[#f2f8ed] px-4 py-16">
       <FadeIn>
-        <p className="text-center font-mono text-xs tracking-[0.25em] text-[#5c7a3a]">GALLERY</p>
+        <p className="text-center font-mono text-xs tracking-[0.25em] text-[#9c7c46]">GALLERY</p>
         <h2 className="mt-2 text-center font-serif text-2xl italic text-[#2c2c24]">
           우리의 순간들
         </h2>

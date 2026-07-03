@@ -11,7 +11,7 @@ export default function DirectionsSection() {
   return (
     <section className="bg-[#f2f8ed] px-6 py-16">
       <FadeIn>
-        <p className="text-center font-mono text-xs tracking-[0.25em] text-[#5c7a3a]">
+        <p className="text-center font-mono text-xs tracking-[0.25em] text-[#9c7c46]">
           DIRECTIONS
         </p>
         <h2 className="mt-2 text-center font-serif text-2xl italic text-[#2c2c24]">
@@ -23,7 +23,7 @@ export default function DirectionsSection() {
         <div className="mt-8 flex flex-col divide-y divide-[#e0e6d8] rounded-2xl bg-white/70 px-5">
           {rows.map((r) => (
             <div key={r.label} className="py-4">
-              <p className="font-mono text-[11px] tracking-widest text-[#5c7a3a]">{r.label}</p>
+              <p className="font-mono text-[11px] tracking-widest text-[#9c7c46]">{r.label}</p>
               <p className="mt-1.5 text-sm leading-relaxed text-[#4a4a3e]">{r.value}</p>
             </div>
           ))}

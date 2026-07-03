@@ -27,5 +27,22 @@ service cloud.firestore {
       allow update: if false;
       allow delete: if true;
     }
+
+    // 참석여부(RSVP) — 신랑신부만 확인하는 데이터이므로 쓰기만 허용하고 읽기는 막습니다.
+    // (Firebase 콘솔의 '데이터' 탭에서는 관리자 권한으로 항상 조회 가능합니다.)
+    match /rsvp/{entryId} {
+      allow read: if false;
+
+      allow create: if
+        request.resource.data.keys().hasAll(['name', 'side', 'attendance', 'createdAt']) &&
+        request.resource.data.name is string &&
+        request.resource.data.name.size() > 0 &&
+        request.resource.data.name.size() <= 20 &&
+        request.resource.data.side in ['groom', 'bride'] &&
+        request.resource.data.attendance in ['yes', 'no'];
+
+      allow update: if false;
+      allow delete: if false;
+    }
   }
 }

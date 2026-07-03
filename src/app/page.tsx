@@ -1,8 +1,10 @@
 import IntroAnimation from "@/components/IntroAnimation";
 import TitleCard from "@/components/TitleCard";
 import CastingSection from "@/components/CastingSection";
+import VideoSection from "@/components/VideoSection";
 import InvitationSection from "@/components/InvitationSection";
 import WhenWhereSection from "@/components/WhenWhereSection";
+import RSVPSection from "@/components/RSVPSection";
 import GallerySection from "@/components/GallerySection";
 import GuestBookSection from "@/components/GuestBookSection";
 import DirectionsSection from "@/components/DirectionsSection";
@@ -14,8 +16,10 @@ export default function Home() {
       <IntroAnimation />
       <TitleCard />
       <CastingSection />
+      <VideoSection />
       <InvitationSection />
       <WhenWhereSection />
+      <RSVPSection />
       <GallerySection />
       <GuestBookSection />
       <DirectionsSection />

@@ -65,8 +65,36 @@ guestbook/{자동 문서 ID}
 - 계좌 정보 (신랑측/신부측)
 - 오시는 길 안내 문구 및 지도 링크
 - 카카오톡 공유 제목/설명
+- 식전 영상 제목/설명
 
 값을 수정하면 사이트 전체(D-Day 계산 포함)에 자동으로 반영됩니다.
+
+## 4-1. 참석여부(RSVP) 응답 확인하기
+
+방명록과 달리 RSVP 응답은 하객에게 공개되지 않고 신랑신부만 볼 수 있도록 되어 있습니다.
+
+1. [Firebase 콘솔](https://console.firebase.google.com) → 프로젝트 → Firestore 데이터베이스 → **데이터** 탭
+2. `rsvp` 컬렉션을 클릭하면 응답이 쌓인 문서 목록이 보입니다.
+3. 문서를 클릭하면 이름/구분(신랑측·신부측)/참석여부/인원수/식사여부/메시지를 확인할 수 있습니다.
+4. 응답이 많아지면 오른쪽 위 메뉴에서 내보내기(Export) 기능으로 백업할 수 있습니다.
+
+## 4-2. 식전 영상 넣기
+
+기본값은 **유튜브 영상 연결**로 되어 있습니다. `src/lib/weddingInfo.ts`의 `videoInfo`에서 관리합니다.
+
+```ts
+export const videoInfo = {
+  type: "youtube",  // "youtube" 또는 "local"
+  youtubeUrl: "https://www.youtube.com/watch?v=xxxxxxxxxxx",
+  localSrc: "/wedding-video.mp4",
+  poster: "/video-poster.jpg",
+  title: "우리의 이야기",
+  caption: "함께해온 시간을 짧은 영상에 담았습니다",
+};
+```
+
+- **유튜브 영상으로 바꾸고 싶을 때**: `youtubeUrl`에 새 유튜브 링크만 붙여넣으면 됩니다 (watch, youtu.be, shorts 링크 모두 지원).
+- **직접 촬영한 영상 파일로 바꾸고 싶을 때**: `type`을 `"local"`로 바꾸고 `public/wedding-video.mp4`(영상)와 `public/video-poster.jpg`(재생 전 썸네일)를 넣어주세요.
 
 ## 5. Vercel 배포
 
